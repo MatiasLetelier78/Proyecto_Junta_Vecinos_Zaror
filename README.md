@@ -9,7 +9,7 @@ Proyecto de la asignatura **DSY1105 Desarrollo de Aplicaciones Móviles** (DUOC 
 ## 2. Integrantes
 | Integrante | Rol |
 |---|---|
-| _[Nombre y apellido]_ | Desarrollo completo: app móvil, microservicios, pruebas unitarias, firma del APK y documentación |
+| _[Matias Letelier]_ | Desarrollo completo: app móvil, microservicios, pruebas unitarias, firma del APK y documentación |
 
 Proyecto desarrollado de forma **individual**. Todos los commits del repositorio y las tareas del tablero de Trello corresponden a un único integrante.
 
