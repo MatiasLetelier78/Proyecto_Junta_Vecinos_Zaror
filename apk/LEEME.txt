@@ -1,0 +1,1 @@
+Copiar aquí app-release.apk después de ./gradlew assembleRelease

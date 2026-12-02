@@ -1,0 +1,38 @@
+services:
+  reservas-service:
+    build:
+      context: ./backend/reservas-service
+      dockerfile: Dockerfile
+    container_name: reservas-service
+    ports:
+      - "8081:8081"
+    volumes:
+      - reservas-data:/app/data
+    restart: unless-stopped
+
+  finanzas-service:
+    build:
+      context: ./backend/finanzas-service
+      dockerfile: Dockerfile
+    container_name: finanzas-service
+    ports:
+      - "8082:8082"
+    volumes:
+      - finanzas-data:/app/data
+    restart: unless-stopped
+
+  usuarios-service:
+    build:
+      context: ./backend/usuarios-service
+      dockerfile: Dockerfile
+    container_name: usuarios-service
+    ports:
+      - "8083:8083"
+    volumes:
+      - usuarios-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  reservas-data:
+  finanzas-data:
+  usuarios-data:
